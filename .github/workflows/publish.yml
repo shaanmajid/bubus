@@ -23,4 +23,4 @@ jobs:
       - run: uv run ruff check --no-fix --select PLE # quick check for syntax errors to avoid waiting time doing the rest of the build
       - run: uv build
       - run: uv run pytest tests                  # dont push the package to PyPI if the tests fail
-      - run: uv publish --trusted-publishing always
+      - uses: pypa/gh-action-pypi-publish@v1.14.0
